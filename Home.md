@@ -1,0 +1,18 @@
+Este es un ejemplo de documentación de proyectos.
+- # paso 1
+
+## - paso 2
+
+### - paso 3
+
+# - paso 4
+
+## - paso 5
+
+### - paso 6
+### - paso 7
+### - paso 8
+### - paso 9
+### - paso 10
+
+
